@@ -1,0 +1,19 @@
+{
+  "name": "user_api",
+  "version": "1.0.0",
+  "description": "Simple API for managing users",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.18.0",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0",
+    "prisma": "^6.18.0"
+  }
+}
